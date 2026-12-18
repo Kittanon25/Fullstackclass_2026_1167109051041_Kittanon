@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ติดต่อฉัน - กฤตานนท์ อ่ำเล็ก (นนท์)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand">
+        <span class="brand-badge">CS3</span>
+        <span>กฤตานนท์ (นนท์)</span>
+      </div>
+
+      <nav class="nav-links" aria-label="เมนูหลัก">
+        <a href="index.html" class="nav-btn">ประวัติส่วนตัว</a>
+        <a href="contact.html" class="nav-btn active">ติดต่อฉัน</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="page active" aria-labelledby="contact-heading">
+      <div class="card contact-card">
+        <div class="contact-header">
+          <span class="tag">หน้าติดต่อ</span>
+          <h1 id="contact-heading">แบบฟอร์มสำหรับติดต่อฉัน</h1>
+          <p class="subtitle">
+            กรอกข้อมูลให้ครบถ้วนทุกช่อง แล้วกดปุ่มส่งข้อความ
+          </p>
+        </div>
+
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="senderName">ชื่อผู้ติดต่อ <span class="required">*</span></label>
+            <input
+              type="text"
+              id="senderName"
+              name="senderName"
+              placeholder="เช่น สมชาย ใจดี"
+            />
+            <small class="error-msg" id="senderNameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="senderEmail">อีเมล <span class="required">*</span></label>
+            <input
+              type="email"
+              id="senderEmail"
+              name="senderEmail"
+              placeholder="เช่น name@example.com"
+            />
+            <small class="error-msg" id="senderEmailError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">หัวข้อที่ต้องการติดต่อ <span class="required">*</span></label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              placeholder="เช่น สอบถามเรื่องโปรเจกต์หรือการร่วมงาน"
+            />
+            <small class="error-msg" id="subjectError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">ข้อความ <span class="required">*</span></label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="พิมพ์รายละเอียดข้อความของคุณที่นี่..."
+            ></textarea>
+            <small class="error-msg" id="messageError"></small>
+          </div>
+
+          <div class="form-actions">
+            <a href="index.html" class="btn btn-secondary">
+              ← กลับหน้าประวัติ
+            </a>
+            <button type="submit" class="btn btn-primary">
+              ส่งข้อความ
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © 2026 กฤตานนท์ อ่ำเล็ก — มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
